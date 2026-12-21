@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+lco-runs/
+baseline/
+*.sqlite*
+.env*
+*.json
+*.zip
